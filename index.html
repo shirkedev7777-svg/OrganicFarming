@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SoilAlive - Home</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --earth:#3d2b1f;
+  --soil:#6b4226;
+  --moss:#4a6741;
+  --leaf:#6b8f3e;
+  --sprout:#a8c76e;
+  --cream:#f5f0e8;
+  --white:#fdfcf8;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--white);
+  color:var(--earth);
+}
+
+/* NAVBAR */
+
+nav{
+  width:100%;
+  padding:20px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(255,255,255,0.95);
+  position:fixed;
+  top:0;
+  left:0;
+  z-index:1000;
+  border-bottom:1px solid rgba(0,0,0,0.08);
+}
+
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:28px;
+  font-weight:900;
+  color:var(--moss);
+}
+
+.logo span{
+  color:var(--leaf);
+}
+
+nav ul{
+  display:flex;
+  gap:25px;
+  list-style:none;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:var(--earth);
+  font-weight:500;
+  transition:0.3s;
+}
+
+nav ul li a:hover{
+  color:var(--moss);
+}
+
+/* HERO */
+
+.hero{
+  min-height:100vh;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  padding:120px 60px 60px;
+  background:linear-gradient(to right,var(--cream),#edf6e5);
+}
+
+.hero-text h1{
+  font-family:'Playfair Display',serif;
+  font-size:65px;
+  line-height:1.1;
+  margin-bottom:20px;
+}
+
+.hero-text h1 span{
+  color:var(--moss);
+}
+
+.hero-text p{
+  font-size:18px;
+  line-height:1.8;
+  color:var(--soil);
+  margin-bottom:30px;
+  max-width:600px;
+}
+
+.hero-buttons{
+  display:flex;
+  gap:20px;
+}
+
+.btn{
+  padding:15px 30px;
+  border-radius:100px;
+  text-decoration:none;
+  font-weight:600;
+}
+
+.btn-primary{
+  background:var(--moss);
+  color:white;
+}
+
+.btn-outline{
+  border:2px solid var(--moss);
+  color:var(--moss);
+}
+
+/* HERO CARD */
+
+.hero-card{
+  background:linear-gradient(135deg,var(--moss),var(--leaf));
+  padding:40px;
+  border-radius:35px;
+  color:white;
+  box-shadow:0 20px 50px rgba(0,0,0,0.2);
+}
+
+.hero-card h2{
+  font-family:'Playfair Display',serif;
+  margin-bottom:20px;
+}
+
+.layer{
+  background:rgba(255,255,255,0.15);
+  padding:15px;
+  margin-bottom:12px;
+  border-radius:12px;
+}
+
+/* SECTION */
+
+.section{
+  padding:100px 60px;
+}
+
+.section-title{
+  text-align:center;
+  margin-bottom:60px;
+}
+
+.section-title h2{
+  font-family:'Playfair Display',serif;
+  font-size:45px;
+  margin-bottom:15px;
+}
+
+.section-title p{
+  max-width:700px;
+  margin:auto;
+  line-height:1.8;
+  color:var(--soil);
+}
+
+/* CARDS */
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.card{
+  background:white;
+  padding:35px;
+  border-radius:25px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+.card h3{
+  margin:15px 0;
+  font-size:24px;
+  font-family:'Playfair Display',serif;
+}
+
+.card p{
+  line-height:1.7;
+  color:var(--soil);
+}
+
+/* FOOTER */
+
+footer{
+  background:var(--earth);
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+.hero{
+  grid-template-columns:1fr;
+  gap:40px;
+}
+
+.cards{
+  grid-template-columns:1fr;
+}
+
+nav{
+  padding:20px;
+  flex-direction:column;
+  gap:15px;
+}
+
+nav ul{
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.hero-text h1{
+  font-size:42px;
+}
+
+.section{
+  padding:80px 20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">Soil<span>Alive</span></div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="soil.html">Soil Health</a></li>
+<li><a href="organic.html">Organic</a></li>
+<li><a href="farming-guide.html">Farming Guide</a></li>
+<li><a href="fertilizers.html">Fertilizers</a></li>
+<li><a href="weather.html">Weather</a></li>
+<li><a href="community.html">Events</a></li>
+<li><a href="join.html">Join Us</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Protecting Our Soil,<br><span>Growing Organically</span></h1>
+
+<p>
+A community project dedicated to soil protection, organic farming,
+sustainable agriculture, and eco-friendly farming methods for a healthier future.
+</p>
+
+<div class="hero-buttons">
+
+<a href="about.html" class="btn btn-primary">Explore</a>

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Join Us - SoilAlive</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --earth:#3d2b1f;
+  --soil:#6b4226;
+  --moss:#4a6741;
+  --leaf:#6b8f3e;
+  --cream:#f5f0e8;
+  --white:#ffffff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--cream);
+  color:var(--earth);
+}
+
+/* NAVBAR */
+
+nav{
+  width:100%;
+  padding:20px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:white;
+  position:fixed;
+  top:0;
+  z-index:1000;
+  border-bottom:1px solid rgba(0,0,0,0.08);
+}
+
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:28px;
+  font-weight:900;
+  color:var(--moss);
+}
+
+.logo span{
+  color:var(--leaf);
+}
+
+nav ul{
+  display:flex;
+  gap:22px;
+  list-style:none;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:var(--earth);
+  font-weight:500;
+}
+
+nav ul li a:hover{
+  color:var(--moss);
+}
+
+/* HERO */
+
+.hero{
+  padding:160px 60px 80px;
+  text-align:center;
+  background:linear-gradient(to right,#edf6e5,var(--cream));
+}
+
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  max-width:850px;
+  margin:auto;
+  line-height:1.9;
+  font-size:18px;
+  color:var(--soil);
+}
+
+/* JOIN SECTION */
+
+.section{
+  padding:90px 60px;
+}
+
+.join-container{
+  max-width:800px;
+  margin:auto;
+  background:white;
+  padding:45px;
+  border-radius:25px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+.join-container h2{
+  text-align:center;
+  font-family:'Playfair Display',serif;
+  font-size:40px;
+  margin-bottom:30px;
+  color:var(--moss);
+}
+
+.input-group{
+  margin-bottom:22px;
+}
+
+.input-group label{
+  display:block;
+  margin-bottom:8px;
+  font-weight:600;
+}
+
+.input-group input,
+.input-group textarea{
+  width:100%;
+  padding:16px;
+  border:1px solid #ccc;
+  border-radius:14px;
+  font-size:16px;
+  font-family:'DM Sans',sans-serif;
+}
+
+.input-group textarea{
+  min-height:140px;
+  resize:vertical;
+}
+
+button{
+  width:100%;
+  padding:16px;
+  border:none;
+  border-radius:50px;
+  background:var(--moss);
+  color:white;
+  font-size:18px;
+  font-weight:600;
+  cursor:pointer;
+}
+
+button:hover{
+  background:var(--leaf);
+}
+
+/* BENEFITS */
+
+.benefits{
+  background:white;
+  padding:80px 60px;
+  margin-top:40px;
+}
+
+.benefits h2{
+  text-align:center;
+  font-family:'Playfair Display',serif;
+  font-size:45px;
+  margin-bottom:35px;
+}
+
+.benefit{
+  max-width:850px;
+  margin:20px auto;
+  background:var(--cream);
+  padding:20px;
+  border-radius:18px;
+  font-size:18px;
+  color:var(--soil);
+}
+
+/* FOOTER */
+
+footer{
+  background:var(--earth);
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+nav{
+  padding:20px;
+  flex-direction:column;
+  gap:15px;
+}
+
+nav ul{
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.hero{
+  padding:160px 20px 60px;
+}
+
+.hero h1{
+  font-size:42px;
+}
+
+.section{
+  padding:60px 20px;
+}
+
+.join-container{
+  padding:30px 20px;
+}
+
+.benefits{
+  padding:60px 20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">Soil<span>Alive</span></div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="soil.html">Soil Health</a></li>
+<li><a href="organic.html">Organic</a></li>
+<li><a href="farming-guide.html">Farming Guide</a></li>
+<li><a href="fertilizers.html">Fertilizers</a></li>
+<li><a href="weather.html">Weather</a></li>
+<li><a href="community.html">Events</a></li>
+<li><a href="join.html">Join Us</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>Join Our Community</h1>
+
+<p>
+Become part of the SoilAlive community and help spread awareness
+about soil protection, organic farming, and sustainable agriculture.
+</p>
+
+</section>
+
+<!-- FORM -->
+
+<section class="section">
+
+<div class="join-container">
+
+<h2>Join Form</h2>
+
+<form>
+
+<div class="input-group">
+<label>Full Name</label>
+<input type="text" placeholder="Enter your name" required>
+</div>
+
+<div class="input-group">
+<label>Email Address</label>
+<input type="email" placeholder="Enter your email" required>
+</div>
+
+<div class="input-group">
+<label>City / Village</label>
+<input type="text" placeholder="Enter your location">
+</div>
+
+<div class="input-group">
+<label>Why do you want to join?</label>
+<textarea placeholder="Write your message"></textarea>
+</div>
+
+<button type="submit">Join Community</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- BENEFITS -->
+
+<section class="benefits">
+
+<h2>Benefits of Joining</h2>
+
+<div class="benefit">🌱 Learn eco-friendly farming methods and soil protection techniques.</div>
+
+<div class="benefit">🤝 Connect with farmers, students, and environmental communities.</div>
+
+<div class="benefit">♻️ Participate in organic farming workshops and awareness programs.</div>
+
+<div class="benefit">🌍 Support environmental protection and sustainable agriculture.</div>
+
+<div class="benefit">💧 Learn water conservation and natural farming practices.</div>
+
+<div class="benefit">🌾 Help create a healthier future for agriculture and nature.</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+SoilAlive Community Project © 2026
+</p>
+
+</footer>
+
+</body>
+</html>

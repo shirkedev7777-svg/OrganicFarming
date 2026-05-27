@@ -1,0 +1,314 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About - SoilAlive</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --earth:#3d2b1f;
+  --soil:#6b4226;
+  --moss:#4a6741;
+  --leaf:#6b8f3e;
+  --cream:#f5f0e8;
+  --white:#ffffff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--cream);
+  color:var(--earth);
+}
+
+/* NAVBAR */
+
+nav{
+  width:100%;
+  padding:20px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:white;
+  position:fixed;
+  top:0;
+  z-index:1000;
+  border-bottom:1px solid rgba(0,0,0,0.08);
+}
+
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:28px;
+  font-weight:900;
+  color:var(--moss);
+}
+
+.logo span{
+  color:var(--leaf);
+}
+
+nav ul{
+  display:flex;
+  gap:22px;
+  list-style:none;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:var(--earth);
+  font-weight:500;
+}
+
+nav ul li a:hover{
+  color:var(--moss);
+}
+
+/* HERO */
+
+.hero{
+  padding:160px 60px 80px;
+  text-align:center;
+  background:linear-gradient(to right,#edf6e5,var(--cream));
+}
+
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  max-width:800px;
+  margin:auto;
+  line-height:1.9;
+  font-size:18px;
+  color:var(--soil);
+}
+
+/* ABOUT CARDS */
+
+.section{
+  padding:90px 60px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.card{
+  background:white;
+  padding:35px;
+  border-radius:25px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+.card h2{
+  font-family:'Playfair Display',serif;
+  margin:15px 0;
+  color:var(--moss);
+}
+
+.card p{
+  line-height:1.8;
+  color:var(--soil);
+}
+
+/* MISSION */
+
+.mission{
+  background:white;
+  padding:80px 60px;
+  text-align:center;
+}
+
+.mission h2{
+  font-family:'Playfair Display',serif;
+  font-size:45px;
+  margin-bottom:20px;
+}
+
+.mission p{
+  max-width:900px;
+  margin:auto;
+  line-height:1.9;
+  color:var(--soil);
+  font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+  background:var(--earth);
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+nav{
+  padding:20px;
+  flex-direction:column;
+  gap:15px;
+}
+
+nav ul{
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.hero{
+  padding:160px 20px 60px;
+}
+
+.hero h1{
+  font-size:42px;
+}
+
+.section{
+  padding:60px 20px;
+}
+
+.grid{
+  grid-template-columns:1fr;
+}
+
+.mission{
+  padding:60px 20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">Soil<span>Alive</span></div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="soil.html">Soil Health</a></li>
+<li><a href="organic.html">Organic</a></li>
+<li><a href="farming-guide.html">Farming Guide</a></li>
+<li><a href="fertilizers.html">Fertilizers</a></li>
+<li><a href="weather.html">Weather</a></li>
+<li><a href="community.html">Events</a></li>
+<li><a href="join.html">Join Us</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>About Our Project</h1>
+
+<p>
+SoilAlive is a community initiative focused on agriculture soil protection and organic farming.
+Our mission is to educate people about healthy soil, natural farming methods,
+environment protection, and sustainable agriculture practices.
+</p>
+
+</section>
+
+<!-- CARDS -->
+
+<section class="section">
+
+<div class="grid">
+
+<div class="card">
+
+<h2>🌍 Our Vision</h2>
+
+<p>
+We want a future where every farmer uses eco-friendly farming methods and protects soil naturally.
+Our vision is to create a future where every farmer uses eco-friendly farming methods and protects the soil naturally. Soil is one of the most important natural resources because it helps plants grow and provides food for humans and animals. Due to the excessive use of chemical fertilizers and pesticides, soil fertility is decreasing day by day. Eco-friendly farming helps to restore soil health and protect the environment.
+In this vision, farmers use natural fertilizers like compost, cow dung manure, vermicompost, and bio-fertilizers instead of harmful chemicals. These methods improve soil texture, increase water-holding capacity, and support healthy crop growth. Organic farming also reduces pollution and keeps food safe and healthy for consumers.
+Protecting soil naturally means preventing soil erosion, avoiding overuse of chemicals, planting trees, and using crop rotation techniques. Healthy soil increases agricultural productivity and supports sustainable farming for future generations.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🌱 Our Goal</h2>
+
+<p>
+To spread awareness about organic farming, reduce chemical fertilizers,
+and improve soil health for better crop production.
+Our goal is to spread awareness about organic farming, reduce the use of chemical fertilizers, and improve soil health for better crop production. Many farmers use chemical fertilizers to increase crop yield quickly, but excessive use damages the soil and affects human health. Therefore, it is important to educate people about the benefits of organic farming.
+Organic farming uses natural materials and traditional methods to grow crops. It encourages the use of compost manure, green manure, bio-fertilizers, and natural pesticides. These methods improve soil fertility naturally and help crops grow in a healthier environment.
+Reducing chemical fertilizers is necessary because chemicals can pollute water, damage useful microorganisms in the soil, and reduce soil productivity over time. Organic farming helps maintain the natural balance of the ecosystem.
+Improving soil health means increasing nutrients in the soil, maintaining moisture, and protecting useful bacteria and earthworms. Healthy soil gives better crop production and improves food quality.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🤝 Community Support</h2>
+
+<p>
+We encourage students, farmers, and local communities to work together
+for sustainable agriculture and environmental protection.
+Community support is very important for sustainable agriculture and environmental protection. Farmers, students, teachers, and local communities should work together to spread awareness about organic farming and soil conservation. When communities unite, they can create a healthier and greener environment.
+Students can organize awareness campaigns, tree plantation programs, and workshops about organic farming. Farmers can share traditional farming knowledge and eco-friendly techniques with others. Local communities can support farmers by buying organic products and encouraging natural farming methods.
+Community participation also helps in protecting water resources, reducing pollution, and maintaining biodiversity. Villages and towns can work together to create compost pits, rainwater harvesting systems, and community gardens. These activities improve environmental health and strengthen social unity.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- MISSION -->
+
+<section class="mission">
+
+<h2>Why This Project Matters</h2>
+
+<p>
+Healthy soil is important for food production, clean water, biodiversity,
+and climate balance. Organic farming improves soil fertility naturally
+and reduces harmful environmental pollution caused by chemicals.
+By protecting soil today, we create a healthier future for coming generations.
+</p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+SoilAlive Community Project © 2026
+</p>
+
+</footer>
+
+</body>
+</html>

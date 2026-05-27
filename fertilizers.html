@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fertilizers - SoilAlive</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --earth:#3d2b1f;
+  --soil:#6b4226;
+  --moss:#4a6741;
+  --leaf:#6b8f3e;
+  --cream:#f5f0e8;
+  --white:#ffffff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--cream);
+  color:var(--earth);
+}
+
+/* NAVBAR */
+
+nav{
+  width:100%;
+  padding:20px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:white;
+  position:fixed;
+  top:0;
+  z-index:1000;
+  border-bottom:1px solid rgba(0,0,0,0.08);
+}
+
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:28px;
+  font-weight:900;
+  color:var(--moss);
+}
+
+.logo span{
+  color:var(--leaf);
+}
+
+nav ul{
+  display:flex;
+  gap:22px;
+  list-style:none;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:var(--earth);
+  font-weight:500;
+}
+
+nav ul li a:hover{
+  color:var(--moss);
+}
+
+/* HERO */
+
+.hero{
+  padding:160px 60px 80px;
+  text-align:center;
+  background:linear-gradient(to right,#edf6e5,var(--cream));
+}
+
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  max-width:850px;
+  margin:auto;
+  line-height:1.9;
+  font-size:18px;
+  color:var(--soil);
+}
+
+/* SECTION */
+
+.section{
+  padding:90px 60px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.card{
+  background:white;
+  padding:35px;
+  border-radius:25px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+.card h2{
+  font-family:'Playfair Display',serif;
+  margin-bottom:15px;
+  color:var(--moss);
+}
+
+.card p{
+  line-height:1.8;
+  color:var(--soil);
+}
+
+/* INFO */
+
+.info{
+  background:white;
+  padding:80px 60px;
+}
+
+.info h2{
+  text-align:center;
+  font-family:'Playfair Display',serif;
+  font-size:45px;
+  margin-bottom:35px;
+}
+
+.list{
+  max-width:850px;
+  margin:auto;
+}
+
+.item{
+  background:var(--cream);
+  padding:20px;
+  margin-bottom:18px;
+  border-radius:18px;
+  font-size:18px;
+  color:var(--soil);
+}
+
+/* FOOTER */
+
+footer{
+  background:var(--earth);
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+nav{
+  padding:20px;
+  flex-direction:column;
+  gap:15px;
+}
+
+nav ul{
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.hero{
+  padding:160px 20px 60px;
+}
+
+.hero h1{
+  font-size:42px;
+}
+
+.section{
+  padding:60px 20px;
+}
+
+.grid{
+  grid-template-columns:1fr;
+}
+
+.info{
+  padding:60px 20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">Soil<span>Alive</span></div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="soil.html">Soil Health</a></li>
+<li><a href="organic.html">Organic</a></li>
+<li><a href="farming-guide.html">Farming Guide</a></li>
+<li><a href="fertilizers.html">Fertilizers</a></li>
+<li><a href="weather.html">Weather</a></li>
+<li><a href="community.html">Events</a></li>
+<li><a href="join.html">Join Us</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>Organic Fertilizers</h1>
+
+<p>
+Organic fertilizers improve soil fertility naturally and support healthy plant growth
+without damaging the environment or soil quality.
+</p>
+
+</section>
+
+<!-- CARDS -->
+
+<section class="section">
+
+<div class="grid">
+
+<div class="card">
+
+<h2>🐄 Cow Dung Manure</h2>
+
+<p>
+Cow dung manure increases soil nutrients and improves soil texture naturally.
+Cow dung manure is a natural fertilizer made from the waste of cows. It is one of the oldest and most commonly used organic fertilizers in agriculture. Cow dung manure improves soil fertility, supports healthy plant growth, and protects the environment from harmful chemicals.
+Farmers use cow dung manure in organic farming because it is eco-friendly, low-cost, and rich in nutrients.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🌿 Compost Manure</h2>
+
+<p>
+Compost is made from organic waste and helps improve soil fertility and water retention.
+Compost manure is a natural fertilizer made by decomposing organic waste such as dry leaves, vegetable peels, crop residue, animal waste, and kitchen waste. It is rich in nutrients and helps improve soil fertility and plant growth. Compost manure is widely used in organic farming because it is eco-friendly and safe for the environment.
+Composting helps recycle waste into useful manure for agriculture and gardening.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🪱 worm-compost(vermicompost)</h2>
+
+<p>
+Vermicompost uses earthworms to create nutrient-rich organic fertilizer for crops.
+Vermicompost, also called worm compost, is a natural fertilizer made with the help of earthworms. Earthworms break down organic waste such as vegetable peels, dry leaves, and animal waste into nutrient-rich compost. Vermicompost improves soil fertility and helps plants grow healthy.
+Vermicomposting is an eco-friendly and sustainable method used in organic farming.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🌱 Green Manure</h2>
+
+<p>
+Green manure improves nitrogen levels in soil and supports healthy crop growth.
+Green manure is a natural fertilizer made by growing special plants and then mixing them into the soil while they are still green. These plants decompose in the soil and increase its fertility. Green manure improves soil health, adds nutrients, and supports healthy crop growth.
+Green manure is widely used in organic farming and sustainable agriculture because it is eco-friendly and reduces the need for chemical fertilizers.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>♻️ Bio Fertilizers</h2>
+
+<p>
+Bio fertilizers contain useful microorganisms that naturally improve soil fertility.
+Bio-fertilizers are natural substances that contain living microorganisms. These microorganisms help plants grow by increasing the availability of nutrients in the soil. Bio-fertilizers improve soil fertility naturally without causing pollution or harming the environment.
+Bio-fertilizers are an important part of organic farming and sustainable agriculture because they reduce the use of chemical fertilizers.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🌾 Natural Farming</h2>
+
+<p>
+Using organic fertilizers helps farmers grow crops safely while protecting nature.
+Natural farming is a method of farming in which crops are grown without using chemical fertilizers, pesticides, or harmful substances. It depends on natural resources like cow dung, compost, bio-fertilizers, and traditional farming methods. Natural farming protects the environment, improves soil fertility, and produces healthy food.
+Natural farming is also called eco-friendly farming because it works in harmony with nature.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- INFO -->
+
+<section class="info">
+
+<h2>Benefits of Organic Fertilizers</h2>
+
+<div class="list">
+
+<div class="item">🌱 Improves soil fertility naturally</div>
+
+<div class="item">💧 Increases water holding capacity of soil</div>
+
+<div class="item">🪱 Supports microorganisms and earthworms</div>
+
+<div class="item">🌍 Reduces environmental pollution</div>
+
+<div class="item">🌾 Produces healthy and nutritious crops</div>
+
+<div class="item">♻️ Eco-friendly and sustainable for farming</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+SoilAlive Community Project © 2026
+</p>
+
+</footer>
+
+</body>
+</html>

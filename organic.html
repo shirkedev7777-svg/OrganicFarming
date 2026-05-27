@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Organic Farming - SoilAlive</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --earth:#3d2b1f;
+  --soil:#6b4226;
+  --moss:#4a6741;
+  --leaf:#6b8f3e;
+  --cream:#f5f0e8;
+  --white:#ffffff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--cream);
+  color:var(--earth);
+}
+
+/* NAVBAR */
+
+nav{
+  width:100%;
+  padding:20px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:white;
+  position:fixed;
+  top:0;
+  z-index:1000;
+  border-bottom:1px solid rgba(0,0,0,0.08);
+}
+
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:28px;
+  font-weight:900;
+  color:var(--moss);
+}
+
+.logo span{
+  color:var(--leaf);
+}
+
+nav ul{
+  display:flex;
+  gap:22px;
+  list-style:none;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:var(--earth);
+  font-weight:500;
+}
+
+nav ul li a:hover{
+  color:var(--moss);
+}
+
+/* HERO */
+
+.hero{
+  padding:160px 60px 80px;
+  text-align:center;
+  background:linear-gradient(to right,#edf6e5,var(--cream));
+}
+
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  max-width:850px;
+  margin:auto;
+  line-height:1.9;
+  font-size:18px;
+  color:var(--soil);
+}
+
+/* SECTION */
+
+.section{
+  padding:90px 60px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.card{
+  background:white;
+  padding:35px;
+  border-radius:25px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+.card h2{
+  font-family:'Playfair Display',serif;
+  margin-bottom:15px;
+  color:var(--moss);
+}
+
+.card p{
+  line-height:1.8;
+  color:var(--soil);
+}
+
+/* METHODS */
+
+.methods{
+  background:white;
+  padding:80px 60px;
+}
+
+.methods h2{
+  text-align:center;
+  font-family:'Playfair Display',serif;
+  font-size:45px;
+  margin-bottom:40px;
+}
+
+.list{
+  max-width:850px;
+  margin:auto;
+}
+
+.list-item{
+  background:var(--cream);
+  margin-bottom:18px;
+  padding:20px;
+  border-radius:18px;
+  font-size:18px;
+  color:var(--soil);
+}
+
+/* FOOTER */
+
+footer{
+  background:var(--earth);
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+nav{
+  padding:20px;
+  flex-direction:column;
+  gap:15px;
+}
+
+nav ul{
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.hero{
+  padding:160px 20px 60px;
+}
+
+.hero h1{
+  font-size:42px;
+}
+
+.section{
+  padding:60px 20px;
+}
+
+.grid{
+  grid-template-columns:1fr;
+}
+
+.methods{
+  padding:60px 20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">Soil<span>Alive</span></div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="soil.html">Soil Health</a></li>
+<li><a href="organic.html">Organic</a></li>
+<li><a href="farming-guide.html">Farming Guide</a></li>
+<li><a href="fertilizers.html">Fertilizers</a></li>
+<li><a href="weather.html">Weather</a></li>
+<li><a href="community.html">Events</a></li>
+<li><a href="join.html">Join Us</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>Organic Farming</h1>
+
+<p>
+Organic farming is a natural method of agriculture that avoids harmful chemicals
+and uses eco-friendly practices to improve soil fertility and crop production.
+</p>
+
+</section>
+
+<!-- CARDS -->
+
+<section class="section">
+
+<div class="grid">
+
+<div class="card">
+
+<h2>🌿 Natural Fertilizers</h2>
+
+<p>
+Organic farming uses compost, cow dung, green manure, and vermicompost to enrich soil naturally.
+Naturally made fertilizers include compost, green manure, and plant-based fertilizers. Compost is prepared from kitchen waste, leaves, and agricultural residues. These fertilizers enrich the soil with essential nutrients and improve its texture. They also enhance the water-holding capacity of soil and support the growth of beneficial organisms. Unlike chemical fertilizers, natural fertilizers do not harm the soil or environment. They are sustainable and promote long-term soil health. 
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🚫 No Chemicals</h2>
+
+<p>
+It avoids harmful pesticides and chemical fertilizers that damage soil and water quality.
+No chemical farming means growing crops without using harmful chemical fertilizers, pesticides, or insecticides. It is also called organic farming or natural farming. In this method, farmers use natural materials like compost, cow dung, vermicompost, and bio-fertilizers to improve soil fertility and protect plants. No chemical farming is safe for humans, animals, soil, and the environment.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🌾 Healthy Crops</h2>
+
+<p>
+Organic farming produces fresh, healthy, and nutritious food while protecting the environment.
+A healthy crop is a crop that grows properly, remains free from diseases and pests, and produces good-quality yield. Healthy crops are essential for food production, economic growth, and sustainable agriculture.
+Crop health depends on factors such as soil fertility, water availability, climate, seeds, fertilizers, and proper farming practices.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>💧 Water Conservation</h2>
+
+<p>
+Healthy organic soil retains water better and reduces water wastage during farming.
+Water conservation means the careful use, protection, and management of water resources to reduce wastage and ensure availability for future generations. Water is one of the most important natural resources and is essential for drinking, agriculture, industry, sanitation, and ecosystem balance.
+Due to population growth, pollution, climate change, and excessive use of groundwater, freshwater resources are decreasing rapidly. Therefore, water conservation has become very important.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🪱 Soil Improvement</h2>
+
+<p>
+Soil improvement refers to the process of enhancing the physical, chemical, and biological properties of soil to increase its fertility, strength, drainage, and productivity. 
+It is important in agriculture, gardening, environmental conservation, and civil engineering.
+Healthy soil supports plant growth, stores water, provides nutrients, and maintains ecological balance. Poor soil can lead to low crop production, erosion, waterlogging, and unstable foundations.
+Organic matter improves soil texture, increases microorganisms, and supports plant growth.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>♻️ Sustainable Future</h2>
+
+<p>
+Organic farming supports long-term sustainable agriculture and environmental protection.
+Organic farming is a holistic agricultural system that harmonizes food production with ecological principles. By avoiding synthetic chemicals and focusing on natural processes, it fosters soil health, protects biodiversity, and mitigates climate change—serving as the cornerstone for a secure, resilient global food
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- METHODS -->
+
+<section class="methods">
+
+<h2>Common Organic Farming Methods</h2>
+
+<div class="list">
+
+<div class="list-item">🌱 Crop Rotation for maintaining soil fertility</div>
+
+<div class="list-item">🪱 Vermicomposting using earthworms</div>
+
+<div class="list-item">🌿 Green Manure to improve nutrients naturally</div>
+
+<div class="list-item">💧 Drip Irrigation for water saving</div>
+
+<div class="list-item">🚜 Natural pest control methods</div>
+
+<div class="list-item">♻️ Recycling farm waste into compost</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+SoilAlive Community Project © 2026
+</p>
+
+</footer>
+
+</body>
+</html>

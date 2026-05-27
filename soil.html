@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soil Health - SoilAlive</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --earth:#3d2b1f;
+  --soil:#6b4226;
+  --moss:#4a6741;
+  --leaf:#6b8f3e;
+  --cream:#f5f0e8;
+  --white:#ffffff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--cream);
+  color:var(--earth);
+}
+
+/* NAVBAR */
+
+nav{
+  width:100%;
+  padding:20px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:white;
+  position:fixed;
+  top:0;
+  z-index:1000;
+  border-bottom:1px solid rgba(0,0,0,0.08);
+}
+
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:28px;
+  font-weight:900;
+  color:var(--moss);
+}
+
+.logo span{
+  color:var(--leaf);
+}
+
+nav ul{
+  display:flex;
+  gap:22px;
+  list-style:none;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:var(--earth);
+  font-weight:500;
+}
+
+nav ul li a:hover{
+  color:var(--moss);
+}
+
+/* HERO */
+
+.hero{
+  padding:160px 60px 80px;
+  text-align:center;
+  background:linear-gradient(to right,#edf6e5,var(--cream));
+}
+
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  max-width:850px;
+  margin:auto;
+  line-height:1.9;
+  font-size:18px;
+  color:var(--soil);
+}
+
+/* SECTION */
+
+.section{
+  padding:90px 60px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.card{
+  background:white;
+  padding:35px;
+  border-radius:25px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+.card h2{
+  font-family:'Playfair Display',serif;
+  margin-bottom:15px;
+  color:var(--moss);
+}
+
+.card p{
+  line-height:1.8;
+  color:var(--soil);
+}
+
+/* INFO */
+
+.info{
+  background:white;
+  padding:80px 60px;
+}
+
+.info h2{
+  text-align:center;
+  font-family:'Playfair Display',serif;
+  font-size:45px;
+  margin-bottom:25px;
+}
+
+.info p{
+  max-width:900px;
+  margin:auto;
+  text-align:center;
+  line-height:1.9;
+  color:var(--soil);
+  font-size:18px;
+}
+
+/* FOOTER */
+
+footer{
+  background:var(--earth);
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+nav{
+  padding:20px;
+  flex-direction:column;
+  gap:15px;
+}
+
+nav ul{
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.hero{
+  padding:160px 20px 60px;
+}
+
+.hero h1{
+  font-size:42px;
+}
+
+.section{
+  padding:60px 20px;
+}
+
+.grid{
+  grid-template-columns:1fr;
+}
+
+.info{
+  padding:60px 20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">Soil<span>Alive</span></div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="soil.html">Soil Health</a></li>
+<li><a href="organic.html">Organic</a></li>
+<li><a href="farming-guide.html">Farming Guide</a></li>
+<li><a href="fertilizers.html">Fertilizers</a></li>
+<li><a href="weather.html">Weather</a></li>
+<li><a href="community.html">Events</a></li>
+<li><a href="join.html">Join Us</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>Soil Health</h1>
+
+<p>
+Healthy soil is the foundation of successful agriculture.
+It provides nutrients, water, and support to plants while protecting ecosystems and maintaining environmental balance.
+</p>
+
+</section>
+
+<!-- CARDS -->
+
+<section class="section">
+
+<div class="grid">
+
+<div class="card">
+
+<h2>🌱 Soil Fertility</h2>
+
+<p>
+Fertile soil contains essential nutrients required for healthy crop growth and better agricultural productivity.
+Soil fertility refers to the ability of soil to provide essential nutrients, water, and support for healthy plant growth. Fertile soil contains important nutrients such as nitrogen, phosphorus, potassium, calcium, and organic matter that help crops grow properly. Good soil fertility is necessary for high agricultural production and healthy food.
+Healthy soil also contains microorganisms, earthworms, air, and moisture that improve plant growth naturally. Fertile soil supports strong roots, healthy leaves, and better crop yield. Farmers depend on fertile soil for successful farming and sustainable agriculture.
+However, excessive use of chemical fertilizers, pesticides, deforestation, and soil erosion reduce soil fertility. Poor soil fertility can lead to weak plants, low crop production, and environmental damage. Therefore, protecting and improving soil fertility is very important.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>💧 Water Retention</h2>
+
+<p>
+Healthy soil stores water effectively and reduces water wastage during farming activities.
+Water retention in soil refers to the ability of soil to hold and store water for plant growth. It is an important property of healthy soil because plants need water to absorb nutrients and grow properly. Soil with good water retention keeps moisture available for crops even during hot weather or less rainfall.
+Different types of soil have different water-holding capacities. Clay soil holds more water, while sandy soil loses water quickly. Organic matter such as compost and manure improves the soil’s ability to retain water.
+Good water retention is very important in agriculture because it helps farmers save water, improve crop growth, and reduce drought effects. Healthy soil with proper moisture supports microorganisms, earthworms, and plant roots.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🪱 Soil Organisms</h2>
+
+<p>
+Earthworms and microorganisms improve soil structure and naturally increase soil fertility.
+Soil organisms are living creatures found in the soil that help maintain soil health and fertility. These organisms include earthworms, bacteria, fungi, insects, algae, protozoa, and other microorganisms. They play an important role in agriculture by improving soil structure, recycling nutrients, and helping plants grow naturally.
+Healthy soil contains millions of tiny organisms that work together to break down dead plants and animal waste into useful nutrients. These nutrients are then absorbed by plants for growth. Soil organisms are considered the “living part” of the soil ecosystem.
+Earthworms are one of the most important soil organisms because they loosen the soil and improve air and water movement. Microorganisms like bacteria and fungi help decompose organic matter and increase soil fertility.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🌾 Crop Growth</h2>
+
+<p>
+Nutritious soil supports strong roots, healthy plants, and higher crop production naturally.
+Crop growth is the process by which plants develop from seeds into mature crops ready for harvest. It is one of the most important parts of agriculture because healthy crop growth leads to better food production and higher farmer income. Crop growth depends on several factors such as fertile soil, water, sunlight, air, nutrients, and proper farming methods.
+Plants go through different stages during growth, including seed germination, root development, leaf formation, flowering, and fruit or grain production. Healthy crops need proper care and a suitable environment to grow successfully.
+Good crop growth is essential for food security, economic development, and sustainable agriculture. Farmers use different methods such as irrigation, organic fertilizers, crop rotation, and pest control to improve crop production.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>🌍 Erosion Control</h2>
+
+<p>
+Plant cover and organic farming methods protect soil from erosion caused by wind and water.
+Soil erosion is a naturally occurring process that affects all landforms, but human activities can accelerate it to a damaging degree. Erosion control refers to the practices, structures, and strategies used to prevent or reduce the wearing away of soil and rock by natural forces—primarily water, wind, and gravity.
+Effectively managing erosion is critical for preserving fertile agricultural land, preventing property damage, protecting water quality, and maintaining healthy ecosystems.
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>♻️ Sustainable Farming</h2>
+
+<p>
+Maintaining soil health helps farmers practice long-term sustainable agriculture safely.
+Sustainable farming is a method of agriculture that meets the needs of the present generation without harming the environment or reducing resources for future generations. It focuses on protecting soil, water, plants, animals, and natural ecosystems while producing healthy food. Sustainable farming encourages the use of natural resources carefully and promotes eco-friendly agricultural practices.
+In sustainable farming, farmers use organic fertilizers, natural pest control methods, crop rotation, water conservation, and soil protection techniques. These methods help maintain soil fertility, reduce pollution, and increase long-term agricultural productivity.
+Sustainable farming is important because modern farming methods that rely heavily on chemical fertilizers and pesticides can damage the environment, reduce soil fertility, and pollute water sources. Sustainable agriculture creates a balance between food production and environmental protection.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- INFO -->
+
+<section class="info">
+
+<h2>Importance of Soil Protection</h2>
+
+<p>
+Soil protection is important because damaged soil reduces crop productivity and harms the environment.
+Using organic fertilizers, crop rotation, composting, and avoiding excessive chemical use
+can improve soil quality naturally and support healthy farming systems.
+</p>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+SoilAlive Community Project © 2026
+</p>
+
+</footer>
+
+</body>
+</html>

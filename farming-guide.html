@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farming Guide - SoilAlive</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --earth:#3d2b1f;
+  --soil:#6b4226;
+  --moss:#4a6741;
+  --leaf:#6b8f3e;
+  --cream:#f5f0e8;
+  --white:#ffffff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--cream);
+  color:var(--earth);
+}
+
+/* NAVBAR */
+
+nav{
+  width:100%;
+  padding:20px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:white;
+  position:fixed;
+  top:0;
+  z-index:1000;
+  border-bottom:1px solid rgba(0,0,0,0.08);
+}
+
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:28px;
+  font-weight:900;
+  color:var(--moss);
+}
+
+.logo span{
+  color:var(--leaf);
+}
+
+nav ul{
+  display:flex;
+  gap:22px;
+  list-style:none;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:var(--earth);
+  font-weight:500;
+}
+
+nav ul li a:hover{
+  color:var(--moss);
+}
+
+/* HERO */
+
+.hero{
+  padding:160px 60px 80px;
+  text-align:center;
+  background:linear-gradient(to right,#edf6e5,var(--cream));
+}
+
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  max-width:850px;
+  margin:auto;
+  line-height:1.9;
+  font-size:18px;
+  color:var(--soil);
+}
+
+/* GUIDE */
+
+.section{
+  padding:90px 60px;
+}
+
+.guide-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:30px;
+}
+
+.guide-card{
+  background:white;
+  padding:35px;
+  border-radius:25px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+.guide-card h2{
+  font-family:'Playfair Display',serif;
+  margin-bottom:18px;
+  color:var(--moss);
+}
+
+.guide-card p{
+  line-height:1.8;
+  color:var(--soil);
+}
+
+/* STEPS */
+
+.steps{
+  background:white;
+  padding:80px 60px;
+}
+
+.steps h2{
+  text-align:center;
+  font-family:'Playfair Display',serif;
+  font-size:45px;
+  margin-bottom:40px;
+}
+
+.step{
+  max-width:900px;
+  margin:20px auto;
+  background:var(--cream);
+  padding:22px;
+  border-radius:18px;
+  font-size:18px;
+  color:var(--soil);
+}
+
+/* FOOTER */
+
+footer{
+  background:var(--earth);
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+nav{
+  padding:20px;
+  flex-direction:column;
+  gap:15px;
+}
+
+nav ul{
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.hero{
+  padding:160px 20px 60px;
+}
+
+.hero h1{
+  font-size:42px;
+}
+
+.section{
+  padding:60px 20px;
+}
+
+.guide-grid{
+  grid-template-columns:1fr;
+}
+
+.steps{
+  padding:60px 20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">Soil<span>Alive</span></div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="soil.html">Soil Health</a></li>
+<li><a href="organic.html">Organic</a></li>
+<li><a href="farming-guide.html">Farming Guide</a></li>
+<li><a href="fertilizers.html">Fertilizers</a></li>
+<li><a href="weather.html">Weather</a></li>
+<li><a href="community.html">Events</a></li>
+<li><a href="join.html">Join Us</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>Farming Guide</h1>
+
+<p>
+This guide explains simple and eco-friendly farming methods
+that help improve crop growth, protect soil health,
+and support sustainable agriculture.
+</p>
+
+</section>
+
+<!-- GUIDE -->
+
+<section class="section">
+
+<div class="guide-grid">
+
+<div class="guide-card">
+
+<h2>🌱 Soil Preparation</h2>
+
+<p>
+Prepare fertile soil by adding compost, removing weeds,
+and maintaining proper moisture before planting crops.
+Soil preparation is the process of making the soil ready for planting crops. It is one of the most important steps in agriculture because healthy soil helps plants grow properly. Proper soil preparation improves soil fertility, water absorption, air circulation, and root growth.
+Farmers prepare the soil before sowing seeds to ensure better crop production and healthy plant growth.
+</p>
+
+</div>
+
+<div class="guide-card">
+
+<h2>🌾 Seed Selection</h2>
+
+<p>
+Choose healthy and high-quality seeds suitable for the climate,
+soil type, and farming season.
+Seed selection is the process of choosing healthy, high-quality seeds for farming. Good seeds are very important for successful agriculture because they help produce healthy plants and high crop yield. Farmers carefully select seeds based on quality, size, resistance to diseases, and suitability to climate and soil.
+Seed selection is one of the first and most important steps in farming.
+</p>
+
+</div>
+
+<div class="guide-card">
+
+<h2>💧 Irrigation</h2>
+
+<p>
+Use efficient watering methods such as drip irrigation
+to save water and maintain healthy crops.
+Irrigation is the artificial process of supplying water to crops and agricultural land when rainfall is insufficient. Water is very important for seed germination, plant growth, and crop production. Irrigation helps farmers grow healthy crops throughout the year and increases agricultural productivity.
+</p>
+
+</div>
+
+<div class="guide-card">
+
+<h2>🪱 Organic Fertilizers</h2>
+
+<p>
+Use natural fertilizers like compost and vermicompost
+to improve soil fertility without harmful chemicals.
+Organic fertilizers are natural substances used to improve soil fertility and help plants grow healthy. These fertilizers are made from plant waste, animal waste, and other natural materials. Organic fertilizers do not contain harmful chemicals, so they are safe for the environment, soil, animals, and humans.
+Organic fertilizers are an important part of organic farming and sustainable agriculture. They provide essential nutrients like nitrogen, phosphorus, and potassium to plants naturally.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- STEPS -->
+
+<section class="steps">
+
+<h2>Basic Farming Steps</h2>
+
+<div class="step">1️⃣ Prepare the land and improve soil quality naturally.</div>
+
+<div class="step">2️⃣ Select healthy seeds suitable for your region.</div>
+
+<div class="step">3️⃣ Plant crops with proper spacing and watering.</div>
+
+<div class="step">4️⃣ Use organic fertilizers and natural pest control methods.</div>
+
+<div class="step">5️⃣ Monitor crop growth and maintain soil moisture.</div>
+
+<div class="step">6️⃣ Harvest crops carefully and store them safely.</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+SoilAlive Community Project © 2026
+</p>
+
+</footer>
+
+</body>
+</html>

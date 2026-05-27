@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Community Events - SoilAlive</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --earth:#3d2b1f;
+  --soil:#6b4226;
+  --moss:#4a6741;
+  --leaf:#6b8f3e;
+  --cream:#f5f0e8;
+  --white:#ffffff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--cream);
+  color:var(--earth);
+}
+
+/* NAVBAR */
+
+nav{
+  width:100%;
+  padding:20px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:white;
+  position:fixed;
+  top:0;
+  z-index:1000;
+  border-bottom:1px solid rgba(0,0,0,0.08);
+}
+
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:28px;
+  font-weight:900;
+  color:var(--moss);
+}
+
+.logo span{
+  color:var(--leaf);
+}
+
+nav ul{
+  display:flex;
+  gap:22px;
+  list-style:none;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:var(--earth);
+  font-weight:500;
+}
+
+nav ul li a:hover{
+  color:var(--moss);
+}
+
+/* HERO */
+
+.hero{
+  padding:160px 60px 80px;
+  text-align:center;
+  background:linear-gradient(to right,#edf6e5,var(--cream));
+}
+
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  max-width:850px;
+  margin:auto;
+  line-height:1.9;
+  font-size:18px;
+  color:var(--soil);
+}
+
+/* EVENTS */
+
+.section{
+  padding:90px 60px;
+}
+
+.events{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.event-card{
+  background:white;
+  padding:35px;
+  border-radius:25px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+.event-card h2{
+  font-family:'Playfair Display',serif;
+  margin-bottom:15px;
+  color:var(--moss);
+}
+
+.event-card p{
+  line-height:1.8;
+  color:var(--soil);
+}
+
+/* COMMUNITY */
+
+.community{
+  background:white;
+  padding:80px 60px;
+}
+
+.community h2{
+  text-align:center;
+  font-family:'Playfair Display',serif;
+  font-size:45px;
+  margin-bottom:35px;
+}
+
+.activity{
+  max-width:850px;
+  margin:20px auto;
+  background:var(--cream);
+  padding:20px;
+  border-radius:18px;
+  font-size:18px;
+  color:var(--soil);
+}
+
+/* FOOTER */
+
+footer{
+  background:var(--earth);
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+nav{
+  padding:20px;
+  flex-direction:column;
+  gap:15px;
+}
+
+nav ul{
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.hero{
+  padding:160px 20px 60px;
+}
+
+.hero h1{
+  font-size:42px;
+}
+
+.section{
+  padding:60px 20px;
+}
+
+.events{
+  grid-template-columns:1fr;
+}
+
+.community{
+  padding:60px 20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">Soil<span>Alive</span></div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="soil.html">Soil Health</a></li>
+<li><a href="organic.html">Organic</a></li>
+<li><a href="farming-guide.html">Farming Guide</a></li>
+<li><a href="fertilizers.html">Fertilizers</a></li>
+<li><a href="weather.html">Weather</a></li>
+<li><a href="community.html">Events</a></li>
+<li><a href="join.html">Join Us</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>Community Events</h1>
+
+<p>
+Our community organizes activities and awareness programs
+to promote soil protection, organic farming, and sustainable agriculture practices.
+</p>
+
+</section>
+
+<!-- EVENTS -->
+
+<section class="section">
+
+<div class="events">
+
+<div class="event-card">
+
+<h2>🌱 Tree Plantation</h2>
+
+<p>
+Community members plant trees to reduce soil erosion and improve environmental health.
+Tree planting is the process of planting young trees to improve the environment and maintain ecological balance. Trees are very important because they provide oxygen, absorb carbon dioxide, conserve soil, and support wildlife.
+Tree plantation programs help reduce pollution, prevent soil erosion, and control climate change
+</p>
+
+</div>
+
+<div class="event-card">
+
+<h2>🌾 Organic Farming Workshop</h2>
+
+<p>
+Farmers and students learn eco-friendly farming methods and natural fertilizer preparation.
+An organic farming workshop is a training program that teaches farmers and students about natural and chemical-free farming methods. These workshops spread awareness about sustainable agriculture and environmental protection.
+Participants learn about organic fertilizers, natural pest control, composting, crop rotation, and water conservation.
+</p>
+
+</div>
+
+<div class="event-card">
+
+<h2>♻️ Compost Training</h2>
+
+<p>
+Training programs teach people how to create compost from organic waste materials.
+Compost training is a program that teaches people how to prepare compost from organic waste such as food scraps, dry leaves, grass, and animal waste. Compost is a natural fertilizer that improves soil fertility and supports organic farming.
+Compost training helps farmers and communities reduce waste and produce eco-friendly manure for crops.
+</p>
+
+</div>
+
+<div class="event-card">
+
+<h2>💧 Water Conservation Drive</h2>
+
+<p>
+Awareness campaigns encourage proper irrigation and water-saving farming methods.
+A water conservation drive is an awareness campaign and action plan to save and manage water resources wisely. Water is essential for agriculture, industries, animals, and human life. Due to population growth and climate change, water scarcity is becoming a serious problem.
+Water conservation drives encourage people to avoid water wastage and use efficient water-saving methods
+</p>
+
+</div>
+
+<div class="event-card">
+
+<h2>🌍 Environmental Awareness</h2>
+
+<p>
+Community meetings spread awareness about climate change and soil protection.
+Environmental awareness means understanding the importance of protecting nature and natural resources such as soil, water, forests, air, and wildlife. It encourages people to reduce pollution and follow eco-friendly practices.
+Environmental awareness is necessary because pollution, deforestation, climate change, and excessive use of natural resources are harming the Earth.
+</p>
+
+</div>
+
+<div class="event-card">
+
+<h2>🤝 Farmer Support Programs</h2>
+
+<p>
+Local groups support farmers with sustainable farming ideas and organic solutions.
+Farmer support programs are government and community initiatives designed to help farmers improve agricultural production, income, and living conditions. These programs provide financial support, training, modern farming knowledge, seeds, fertilizers, irrigation facilities, and market assistance to farmers.
+Farmers are the backbone of the economy because they produce food for society. However, farmers often face problems such as low income, climate change, crop failure, water shortage, and lack of resources. Farmer support programs help solve these problems and encourage sustainable agriculture.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- COMMUNITY -->
+
+<section class="community">
+
+<h2>Community Activities</h2>
+
+<div class="activity">🌿 Promote eco-friendly and chemical-free farming methods.</div>
+
+<div class="activity">🌱 Encourage students to participate in environmental projects.</div>
+
+<div class="activity">♻️ Recycle organic waste into compost and manure.</div>
+
+<div class="activity">💧 Teach water conservation and irrigation management.</div>
+
+<div class="activity">🌍 Protect biodiversity and maintain healthy ecosystems.</div>
+
+<div class="activity">🤝 Build strong connections between farmers and communities.</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+SoilAlive Community Project © 2026
+</p>
+
+</footer>
+
+</body>
+</html>

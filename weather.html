@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather - SoilAlive</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+  --earth:#3d2b1f;
+  --soil:#6b4226;
+  --moss:#4a6741;
+  --leaf:#6b8f3e;
+  --cream:#f5f0e8;
+  --white:#ffffff;
+  --sky:#dff3ff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'DM Sans',sans-serif;
+  background:var(--cream);
+  color:var(--earth);
+}
+
+/* NAVBAR */
+
+nav{
+  width:100%;
+  padding:20px 60px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:white;
+  position:fixed;
+  top:0;
+  z-index:1000;
+  border-bottom:1px solid rgba(0,0,0,0.08);
+}
+
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:28px;
+  font-weight:900;
+  color:var(--moss);
+}
+
+.logo span{
+  color:var(--leaf);
+}
+
+nav ul{
+  display:flex;
+  gap:22px;
+  list-style:none;
+}
+
+nav ul li a{
+  text-decoration:none;
+  color:var(--earth);
+  font-weight:500;
+}
+
+nav ul li a:hover{
+  color:var(--moss);
+}
+
+/* HERO */
+
+.hero{
+  padding:160px 60px 80px;
+  text-align:center;
+  background:linear-gradient(to right,var(--sky),var(--cream));
+}
+
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  max-width:850px;
+  margin:auto;
+  line-height:1.9;
+  font-size:18px;
+  color:var(--soil);
+}
+
+/* WEATHER SECTION */
+
+.section{
+  padding:90px 60px;
+}
+
+.weather-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:25px;
+}
+
+.weather-card{
+  background:white;
+  padding:35px;
+  border-radius:25px;
+  text-align:center;
+  box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+.weather-card h2{
+  font-family:'Playfair Display',serif;
+  margin:15px 0;
+  color:var(--moss);
+}
+
+.weather-card p{
+  line-height:1.8;
+  color:var(--soil);
+}
+
+/* TIPS */
+
+.tips{
+  background:white;
+  padding:80px 60px;
+}
+
+.tips h2{
+  text-align:center;
+  font-family:'Playfair Display',serif;
+  font-size:45px;
+  margin-bottom:35px;
+}
+
+.tip-list{
+  max-width:850px;
+  margin:auto;
+}
+
+.tip{
+  background:var(--cream);
+  padding:20px;
+  margin-bottom:18px;
+  border-radius:18px;
+  font-size:18px;
+  color:var(--soil);
+}
+
+/* FOOTER */
+
+footer{
+  background:var(--earth);
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+nav{
+  padding:20px;
+  flex-direction:column;
+  gap:15px;
+}
+
+nav ul{
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+.hero{
+  padding:160px 20px 60px;
+}
+
+.hero h1{
+  font-size:42px;
+}
+
+.section{
+  padding:60px 20px;
+}
+
+.weather-grid{
+  grid-template-columns:1fr;
+}
+
+.tips{
+  padding:60px 20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">Soil<span>Alive</span></div>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="soil.html">Soil Health</a></li>
+<li><a href="organic.html">Organic</a></li>
+<li><a href="farming-guide.html">Farming Guide</a></li>
+<li><a href="fertilizers.html">Fertilizers</a></li>
+<li><a href="weather.html">Weather</a></li>
+<li><a href="community.html">Events</a></li>
+<li><a href="join.html">Join Us</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<h1>Weather & Farming</h1>
+
+<p>
+Weather plays an important role in agriculture.
+Temperature, rainfall, humidity, and seasonal changes directly affect crop growth and farming activities.
+</p>
+
+</section>
+
+<!-- WEATHER CARDS -->
+
+<section class="section">
+
+<div class="weather-grid">
+
+<div class="weather-card">
+
+<h2>☀️ Sunlight</h2>
+
+<p>
+Plants need proper sunlight for photosynthesis and healthy crop development.
+Sunlight is one of the most important natural factors for plant growth and agriculture. Plants use sunlight to prepare food through the process of photosynthesis. Without sunlight, plants cannot grow properly or produce fruits and grains.
+Sunlight provides energy that helps plants develop healthy leaves, stems, flowers, and roots. Different crops require different amounts of sunlight for proper growth.
+</p>
+
+</div>
+
+<div class="weather-card">
+
+<h2>🌧️ Rainfall</h2>
+
+<p>
+Balanced rainfall improves soil moisture and supports better crop production.
+Rainfall is the water that falls from clouds in the form of rain. It is the main source of water for agriculture and plant growth. Adequate rainfall helps maintain soil moisture and supports healthy crops.
+Different crops need different amounts of rainfall. Too little rainfall causes drought, while excessive rainfall may lead to floods and crop damage.
+</p>
+
+</div>
+
+<div class="weather-card">
+
+<h2>💨 Wind</h2>
+
+<p>
+Strong winds can damage crops, while gentle airflow helps plant growth.
+Wind is the movement of air and plays an important role in agriculture and climate. Moderate wind is beneficial for plants because it helps in pollination and seed dispersal. However, very strong winds can damage crops and cause soil erosion.
+Wind also affects temperature, humidity, and evaporation in farming areas.
+</p>
+
+</div>
+
+<div class="weather-card">
+
+<h2>🌡️ Temperature</h2>
+
+<p>
+Different crops require different temperature conditions for proper growth.
+Temperature refers to the level of heat or cold in the atmosphere. It is an important climatic factor that affects crop growth, soil organisms, and agricultural productivity.
+Different crops grow best at different temperatures. Proper temperature helps seed germination, flowering, and fruit development.
+</p>
+
+</div>
+
+<div class="weather-card">
+
+<h2>💧 Humidity</h2>
+
+<p>
+Humidity affects water loss in plants and influences crop health.
+Humidity is the amount of water vapor present in the air. It affects plant growth, rainfall, and climate conditions. Proper humidity is necessary for healthy crop growth.
+High humidity can encourage plant diseases, while very low humidity can dry plants quickly.
+</p>
+
+</div>
+
+<div class="weather-card">
+
+<h2>⛈️ Climate Change</h2>
+
+<p>
+Climate change impacts farming through irregular rainfall and rising temperatures.
+Climate change refers to long-term changes in temperature, rainfall, wind patterns, and weather conditions on Earth. Human activities such as deforestation, pollution, and excessive use of fossil fuels are major causes of climate change.
+Climate change affects agriculture, water resources, forests, wildlife, and human life. Farmers face problems such as irregular rainfall, droughts, floods, and rising temperatures.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TIPS -->
+
+<section class="tips">
+
+<h2>Weather Safety Tips for Farmers</h2>
+
+<div class="tip-list">
+
+<div class="tip">🌧️ Store rainwater properly for dry seasons.</div>
+
+<div class="tip">☀️ Protect crops from extreme heat using mulching methods.</div>
+
+<div class="tip">💨 Use tree barriers to reduce wind damage.</div>
+
+<div class="tip">🌾 Select crops suitable for local climate conditions.</div>
+
+<div class="tip">💧 Maintain proper irrigation during low rainfall periods.</div>
+
+<div class="tip">⛈️ Monitor weather forecasts before farming activities.</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>
+SoilAlive Community Project © 2026
+</p>
+
+</footer>
+
+</body>
+</html>
